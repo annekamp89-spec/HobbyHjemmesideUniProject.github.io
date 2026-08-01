@@ -1,0 +1,61 @@
+body{
+        background-color: lightcyan; /* baggrunds farven på hele HTML'et*/
+    }
+h1 { /* Der er lavet om på fonten, farven, border, margin og at den ligger i midten af skærmen*/
+        text-align: center;
+        color: blue;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        margin: 2px;
+        border: 4px solid rgb(84, 143, 88);
+    } 
+#blue{ /* CSS ID selevtor til at få et HTML-elemt til at have en bestemt stil*/
+    color: blue;
+}
+p{ /* Lavet om på fonten og placeringen*/
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+    }
+li{ /* Lavet om på placeringen, baggrundsfarven og borderen*/
+    display: inline;
+    text-align: center;
+    background-color: lightyellow;
+    border: 2px;;
+    }
+img:hover{ /* CSS Pseudo-klasse - hover effekten på billederne*/
+        border: 5px solid blue;
+    }
+img{ /* Lavet om på placering, magin og border-radius*/
+        float: middle;
+        margin: 5px;
+        border-radius: 5cap;
+    }
+.menuliste{ /* CSS class selector - Har skule lave om på stilen i flere HTML-elemeter*/
+        background-color: lightyellow;
+        padding: 5px 15px ;
+        font-size: 13px;
+        border: 4px solid rgb(84, 143, 88);
+        text-align: center;
+        margin: 5px;
+    }
+button:hover{ /* CSS Pseudo-klasse - Hover effekt på knapperne*/
+    font-weight: bold;
+    background-color: yellow;
+}
+.Vejret{ /* CSS class selector - Har skule lave om på stilen i flere HTML-elemeter*/
+    text-align: center;
+}
+h3{ /* Lavet om på placeringen*/
+    text-align: center;
+}
+.sommer{ /* CSS class selector - Har skule lave om på stilen i flere HTML-elemeter*/
+    text-align: center;
+}
+.Bjerge{ /* CSS class selector - Har skule lave om på stilen i flere HTML-elemeter*/
+    text-align: center;
+}
+.Hansi{
+    text-align: center;
+}
+h4{ /* Lavet om på placeringen */
+    text-align: center; 
+}

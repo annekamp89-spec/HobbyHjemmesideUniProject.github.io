@@ -1,0 +1,27 @@
+body{ /* Ændret på baggrundsfarven */
+    background-color: lightgoldenrodyellow;
+}
+h1{ /* Ændret på farve og fonten*/
+    color: deeppink;
+    font-weight: bold;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+h3{ /* Ændret på farven og fonten*/
+    color: deeppink;
+    font-family: Arial, Helvetica, sans-serif;
+}
+p{ /* Ændret på farven og fonten*/
+    color: deeppink;
+    font-family: Arial, Helvetica, sans-serif;
+}
+img:hover{ /* CSS Pseudo-klasse - hover effekt på billederne*/
+    border: 5px solid deeppink;
+}
+img{ /* Ændret på borderen på billederne */
+    border-radius: 5cqmin;
+}
+a{ /* Ændret på cursor, farven og fonten*/
+    cursor:grab;
+    color: deeppink;
+    font-family: Arial, Helvetica, sans-serif;
+}

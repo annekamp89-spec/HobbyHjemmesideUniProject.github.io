@@ -1,0 +1,23 @@
+li:hover{ /* CSS Pseudo-klasse - Hover effekten på listen*/
+    font-weight: bold;
+    color: blueviolet;
+}
+li{ /* Ændret på listens farve*/
+    color:fuchsia;
+}
+img:hover{ /* CSS Pseudo-klasse - Hover effekten på billederne*/
+    border: 2px solid blueviolet;
+}
+img{ /* Ændret på billedernes border*/
+    border-radius: 5cap;
+}
+body{ /* Ændret baggrunds farven*/
+    background-color: lightpink;
+}
+a{ /* Ændret på linkets farve*/
+    color: fuchsia;
+}
+a:hover{ /* CSS Pseudo-klasse - hovereffekt på linket*/
+    color: blueviolet;
+    font-weight: bold;
+}

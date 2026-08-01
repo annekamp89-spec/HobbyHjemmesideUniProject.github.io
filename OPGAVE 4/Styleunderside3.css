@@ -1,0 +1,37 @@
+body{
+    background-color: lightskyblue;
+}
+.skift {
+  background-color: lawngreen;
+}
+h1{
+    text-align: center;
+}
+.stor{
+  font-weight: lighter;
+  
+}
+img{
+    width: 400px;
+    margin: 5px;
+}
+img:hover{
+    border: 4px solid lightskyblue;
+}
+
+#pictures { /* ID-selector */
+  display: flex;
+  flex-wrap: wrap; /* gør at de hopper ned på ny række */
+  gap: 20px;
+  justify-content: center;
+}
+
+.picture { /* class-selector */
+  flex: 0 0 calc(50% - 20px); /* to per række - styrer størrelsen på hvert barn-element */
+  max-width: 500px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  background: lightgoldenrodyellow;
+}
